@@ -179,6 +179,16 @@ class newEnergy(mapTemplate, languageTemplate):
                     frame=True,
                     v=v
                 )
+                # Add JDX in main map
+                self._plotMap(
+                    df, None,
+                    self.dashline[0], self.dashline[1],
+                    None,
+                    "JDX", ax,
+                    otherLayer=[level2.boundary],
+                    frame=True,
+                    v=v
+                )
 
             # Special figure for Global South
             elif iso3 == "GS":

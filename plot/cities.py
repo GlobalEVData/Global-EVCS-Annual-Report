@@ -318,7 +318,16 @@ class plotCities(mapTemplate, baseTemplate):
                 "JDX", axJDX,
                 frame=True
             )
-            self._plotMap(df, dfInvalid, level1, level2, None, iso3, axJDX, frame=True)
+            # Data in JDX
+            self._plotMap(df, dfInvalid, level1, level2, None, "JDX", axJDX, frame=True)
+            # Plot JDX on main map
+            self._plotMap(
+                self.dashline[0], gpd.GeoSeries(),
+                self.dashline[1], gpd.GeoSeries(),
+                None,
+                "JDX", ax,
+                frame=True
+            )
         
         # Special figure for Global South
         elif iso3 == "GS":
