@@ -1,6 +1,6 @@
 # Global EVCS Annual Report 2026
 
-This repository provides the geospatial analysis and visualization workflow for the **Global Public Electric Vehicle Charging Infrastructure Annual Report 2026**. It evaluates public charging infrastructure at the city and country levels. The data used in this report are shared through the Global EV Data Initiative ([https://globalevdata.github.io/](https://globalevdata.github.io/)).
+This repository provides the geospatial analysis and visualization workflow for the **Global Public Electric Vehicle Charging Infrastructure Annual Report 2026**. It evaluates public charging infrastructure at the city and country/region levels. The data used in this report are shared through the Global EV Data Initiative ([https://globalevdata.github.io/](https://globalevdata.github.io/)).
 ![Global EV Data Initiative](image_Global%20EV%20Initiative.png)
 
 The workflow integrates EV charging-station locations with population rasters, points of interest (POIs), built-up areas, administrative boundaries, and renewable-energy rasters to evaluate:
@@ -165,7 +165,7 @@ The repository includes [`requirements.txt`](requirements.txt), [`sample.ipynb`]
 
 4. Inspect the generated outputs in `__sampleData/data/` and figures in `__sampleData/fig_en/`. The repository already includes sample outputs; rerunning the analysis can overwrite them.
 
-The sample covers a limited USA study area (Los Angeles, California), so use `"USA"` for maps and `iso3s=["USA"]` for accessibility bars. `plot.drawOverall()` can produce charts, but its country rankings on this sample are not global report results. For the complete study, obtain the remaining country inputs and edit the absolute paths in `main_2025.ipynb`.
+The sample covers a limited USA study area (Los Angeles, California), so use `"USA"` for maps and `iso3s=["USA"]` for accessibility bars. `plot.drawOverall()` can produce charts, but its country/region rankings on this sample are not global report results. For the complete study, obtain the remaining country/region inputs and edit the absolute paths in `main_2025.ipynb`.
 
 ---
 
