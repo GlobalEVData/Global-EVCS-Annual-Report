@@ -3,14 +3,14 @@
 This repository provides the geospatial analysis and visualization workflow for the **Global Public Electric Vehicle Charging Infrastructure Annual Report 2026**. It evaluates public charging infrastructure at the city and country/region levels. The data used in this report are shared through the Global EV Data Initiative ([https://globalevdata.github.io/](https://globalevdata.github.io/)).
 ![Global EV Data Initiative](image_Global%20EV%20Initiative.png)
 
-The workflow integrates EV charging-station locations with population rasters, points of interest (POIs), built-up areas, administrative boundaries, and renewable-energy rasters to evaluate:
+The workflow integrates *Global Public EV Charging Station 2025 dataset (GPEVCS-2025)* with population rasters, points of interest (POIs), built-up areas, administrative boundaries, and renewable-energy rasters to evaluate:
 
-- spatial distribution and concentration;
-- geographic, population, and POI coverage;
-- charging-station accessibility;
-- spatial equity;
-- solar- and wind-energy potential; and
-- publication-ready maps and statistical figures.
+- Spatial concentration;
+- Spatial coverage of geographic, population, and activity facilities;
+- Accessibility;
+- Spatial equity;
+- Solar- and wind-energy potential; and
+- Publication-ready maps and statistical figures.
 
 The primary workflow is implemented in [`main_2025.ipynb`](main_2025.ipynb). For the bundled USA example, start with [`sample.ipynb`](sample.ipynb).
 
