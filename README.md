@@ -1,6 +1,6 @@
 # Global EVCS Annual Report 2026
 
-This repository provides the geospatial analysis and visualization workflow for the **Global Public Electric Vehicle Charging Infrastructure Annual Report 2026**. The DOI for the Chinese edition is 10.13140/RG.2.2.32754.95687, and the DOI for the English edition is 10.13140/RG.2.2.22688.62723. It evaluates public charging infrastructure at the city and country/region levels. The data used in this report are shared through the Global EV Data Initiative ([https://globalevdata.github.io/](https://globalevdata.github.io/)).
+This repository provides the geospatial analysis and visualization workflow for the **Global Public Electric Vehicle Charging Infrastructure Annual Report 2026**. Both the ([Chinese edition])(https://www.researchgate.net/publication/419975126_Global_Public_Electric_Vehicle_Charging_Infrastructure_Annual_Report_2026) and the English edition are available. It evaluates public charging infrastructure at the city and country/region levels. The data used in this report are shared through the Global EV Data Initiative ([https://globalevdata.github.io/](https://globalevdata.github.io/)).
 ![Global EV Data Initiative](image_Global%20EV%20Initiative.png)
 
 The workflow integrates *Global Public EV Charging Station 2025 dataset (GPEVCS-2025)* with population rasters, points of interest (POIs), built-up areas, administrative boundaries, and renewable-energy rasters to evaluate:
